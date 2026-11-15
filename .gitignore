@@ -33,4 +33,3 @@ temp/
 /src/generated/prisma
 
 .vercel
-config.bat
