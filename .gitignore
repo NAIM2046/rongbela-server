@@ -33,3 +33,5 @@ temp/
 /src/generated/prisma
 
 .vercel
+.env
+.env.local
